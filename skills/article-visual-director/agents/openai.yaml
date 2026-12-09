@@ -1,0 +1,4 @@
+interface:
+  display_name: "文章视觉导演"
+  short_description: "按读者问题策划并制作文章封面、配图和教程图文"
+  default_prompt: "Use $article-visual-director to answer the reader's likely questions from the source, then create article visuals with a content-specific visual concept, suitable composition, accurate text, preserved screenshots, and the right AI or HTML rendering method."
