@@ -18,3 +18,7 @@ Eric Skills is a collection of agent skills adapted from the open-source `dbskil
 | `/eric-action` and `/eric-deconstruct` | Work through execution or clarify a concept |
 
 The repository also includes a chatroom skill and an upgrade workflow. Open it in a compatible coding agent and invoke a skill by its slash command.
+
+## 工程方法
+
+我做复杂系统坚持架构先行：先定边界与契约，再用类型检查、单元测试和 CI 持续验证规则；每一步都可检查，最后由人审阅实际结果。
